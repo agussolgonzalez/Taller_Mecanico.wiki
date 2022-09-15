@@ -1,0 +1,1 @@
+El proyecto intenta ser un sistema de registros para talleres mecánicos, un formulario donde se cargan los vehículos, y los datos del mismo para realizar el servicio de cambio de aceite y filtro utilizando la fecha y los kilómetros realizados para saber cuando deberá volver a realizar el próximo servicio   
